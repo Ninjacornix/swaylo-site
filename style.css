@@ -1,0 +1,146 @@
+:root {
+  --bg: #FBF6EE;
+  --surface: #FFFFFF;
+  --text: #141923;
+  --muted: #5A6475;
+  --border: rgba(20, 25, 35, 0.1);
+  --blue: #2458E6;
+  --coral: #EE5D43;
+  --gold: #F3AD2E;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0B0E14;
+    --surface: #161A23;
+    --text: #F2F5FA;
+    --muted: #98A2B3;
+    --border: rgba(255, 255, 255, 0.1);
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand img {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.brand span {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+nav a:hover, nav a.active {
+  color: var(--blue);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 28px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 32px;
+  letter-spacing: -0.03em;
+  margin: 0 0 10px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 24px 0 8px;
+}
+
+p, li {
+  color: var(--muted);
+}
+
+a.cta {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: var(--blue);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.pill {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(36, 88, 230, 0.1);
+  color: var(--blue);
+}
+
+.pill.coral { background: rgba(238, 93, 67, 0.12); color: var(--coral); }
+.pill.gold { background: rgba(243, 173, 46, 0.18); color: #b57600; }
+
+footer {
+  margin-top: 40px;
+  font-size: 13px;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
